@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prosper University</title>
+<meta name="description" content="Seu passo a passo para a licença 2-14 na Flórida, um passo de cada vez.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Prosper University">
+<meta property="og:title" content="Prosper University">
+<meta property="og:description" content="Seu passo a passo para a licença 2-14 na Flórida, um passo de cada vez.">
+<meta property="og:url" content="https://prosperuniversity.github.io/">
+<meta property="og:image" content="https://prosperuniversity.github.io/og.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE a calm coach, clean and chic
+   IDEA one full page per step, held in the gold corner frame of the Prosper logo
+   PICTURE a large object for each step: jacket, book, exam, fingerprint, licence, key
+   COLOUR brand black, white, gold
+   TYPE Instrument Sans
+   LAYOUT laptop: black picture panel beside white tasks; phone: picture, title, tasks */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#141312);--soft:light-dark(#f3f1ec,#201f1c);--ink:light-dark(#131211,#f5f3ee);--mute:light-dark(#5c5851,#b8b2a7);--line:light-dark(#d9d5cc,#3d3a34);--gold:#f3b229}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Instrument Sans",Helvetica,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(32px,4.2vw,50px);line-height:1.06;letter-spacing:-.02em;font-weight:600;text-wrap:balance}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.12;letter-spacing:-.02em;font-weight:600;text-wrap:balance}
+h3{font-size:19px;line-height:1.3}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+[hidden]{display:none!important}
+.in{max-width:1180px;margin:auto}
+.band{padding:clamp(32px,5vw,68px) max(5vw,18px)}
+.soft{background:var(--soft)}
+.sub{color:var(--mute);max-width:62ch;margin-top:10px}
+/* topo */
+.bar0{background:#000;color:#fff;padding:12px max(3vw,18px);display:flex;align-items:center;gap:20px;justify-content:space-between}
+.bar0 img{display:block;height:46px;width:98px;object-fit:cover}
+.tabs{display:flex;gap:6px;flex:1;max-width:1080px}
+.tabs a,.tabs span{flex:1;text-align:center;font-size:14px;text-decoration:none;padding:10px 0 8px;border-bottom:4px solid #4a4741;color:#a9a49a;white-space:nowrap}
+.tabs .done{border-color:var(--gold);color:#fff}
+.tabs .on{color:#fff;font-weight:600;border-color:#fff}
+.tabs .on.done{border-color:var(--gold)}
+.count{display:none;font-weight:600;white-space:nowrap}
+/* botões */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:12px 24px;border:0;border-radius:10px;background:var(--gold);color:#131211;font-weight:600;text-decoration:none;cursor:pointer;text-align:center;line-height:1.25}
+.btn:hover{background:#ffc64d}
+.btn[disabled]{background:var(--soft);color:var(--mute);cursor:not-allowed}
+.btn.dark{background:#000;color:#fff}
+.btn.dark:hover{background:#2b2926}
+.btn.out{background:none;border:1.5px solid currentColor;color:inherit}
+.btn svg{width:22px;height:22px;flex:none}
+/* início */
+.home{background:#000;color:#fff}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,60px);align-items:center}
+.hero p{color:#cfcac0;margin:16px 0 24px;max-width:44ch}
+.frame{position:relative;padding:12px;display:block;text-decoration:none;color:#fff}
+.frame::before,.frame::after{content:"";position:absolute;width:42%;height:55%;border:solid var(--gold);pointer-events:none}
+.frame::before{left:0;top:0;border-width:3px 0 0 3px}
+.frame::after{right:0;bottom:0;border-width:0 3px 3px 0}
+.shot{display:block;overflow:hidden;aspect-ratio:16/9}
+.shot img{width:100%;height:100%;object-fit:cover;transform:scale(1.05);transform-origin:50% 0;display:block}
+.cap{position:absolute;left:12px;right:12px;bottom:12px;padding:40px 16px 12px;background:linear-gradient(transparent,#000c);font-weight:600}
+.path{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 48px}
+.path li{border-bottom:1px solid var(--line)}
+.path a,.path span.row{display:grid;grid-template-columns:40px minmax(0,1fr);gap:14px;align-items:center;min-height:72px;text-decoration:none;font-weight:600}
+.path span.row{color:var(--mute);font-weight:500}
+.path i{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);font-style:normal}
+.path .done i{background:var(--gold);border-color:var(--gold);color:#111}
+.path .now i{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+/* passo */
+.step{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);min-height:calc(100vh - 70px)}
+.side{background:#000;color:#fff;padding:clamp(20px,3vw,44px) max(3vw,18px);display:flex;flex-direction:column;justify-content:center;gap:26px}
+.art{position:relative;align-self:center;width:min(100%,350px);padding:16px}
+.art::before,.art::after{content:"";position:absolute;width:38%;height:50%;border:solid var(--gold)}
+.art::before{left:0;top:0;border-width:3px 0 0 3px}
+.art::after{right:0;bottom:0;border-width:0 3px 3px 0}
+.art svg{display:block;width:100%;height:auto;position:relative}
+.side p{color:#d6d1c7;margin-top:12px;max-width:46ch}
+.side .hi{color:var(--gold);font-weight:600;margin:0 0 8px;font-size:19px}
+.work{padding:clamp(24px,3.6vw,52px) max(4vw,18px);align-self:center;width:100%;max-width:760px}
+.todo{list-style:none;margin:14px 0 24px;padding:0}
+.todo li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 18px;padding:20px 0;border-bottom:1px solid var(--line);align-items:start}
+.todo p{color:var(--mute);margin-top:4px;font-size:16px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}
+.links a{display:inline-flex;align-items:center;gap:9px;min-height:46px;padding:8px 16px;border-radius:10px;background:var(--soft);font-weight:600;font-size:16px;text-decoration:none;line-height:1.25}
+.links a:hover{background:var(--line)}
+.links svg{width:18px;height:18px;flex:none}
+.tick{display:flex;align-items:center;gap:8px;min-height:46px;cursor:pointer;font-weight:600;font-size:16px}
+.tick input{width:28px;height:28px;margin:0;accent-color:var(--gold)}
+.acts{display:grid;gap:12px}
+.hint{color:var(--mute);font-size:15px;text-align:center}
+/* concluído */
+.win{background:var(--gold);color:#131211;min-height:calc(100vh - 70px);display:grid;place-items:center;padding:32px 20px;text-align:center}
+.win>div{max-width:560px;display:grid;gap:18px;justify-items:center}
+.win svg.ok{width:120px;height:120px}
+.win .btn{width:min(100%,420px)}
+.win .btn.out:hover{background:#0001}
+/* aulas e tutoriais */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px 56px;margin-top:28px;align-items:start}
+.bar{display:grid;grid-template-columns:minmax(0,1fr) 32px;gap:2px 12px;padding:8px 0;align-items:center}
+.bar span{grid-column:1/-1}
+.bar u{display:block;height:20px;background:light-dark(#c9c4b8,#575249)}
+.bar.hot u{background:var(--gold)}
+.bar strong{text-align:right}
+.facts{margin:0}
+.facts div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.facts dt{color:var(--mute)}
+.facts dd{margin:0;font-weight:500}
+.form{display:flex;flex-wrap:wrap;gap:14px 22px;margin:22px 0}
+.form label{display:grid;gap:6px;font-weight:500}
+input[type=date],input[type=search],select{min-height:48px;padding:8px 12px;border:1px solid var(--mute);border-radius:8px;background:var(--bg);font-size:16px}
+#q{width:100%;max-width:560px;margin-top:20px}
+.plan{list-style:none;margin:0;padding:0;columns:2;column-gap:56px}
+.plan li{break-inside:avoid;display:grid;grid-template-columns:7.6em minmax(0,1fr);gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+.plan time{font-weight:600;white-space:nowrap}
+.lib{columns:2;column-gap:56px;margin-top:14px}
+.grp{break-inside:avoid;padding-top:22px}
+.vid{display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:center;padding:10px 0;min-height:56px;text-decoration:none;border-bottom:1px solid var(--line);line-height:1.35}
+.vid:hover span{text-decoration:underline;text-underline-offset:3px}
+.vid small{display:block;color:var(--mute);font-size:14px}
+.vid svg{width:36px;height:36px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{font-weight:600;cursor:pointer}
+.faq p{max-width:68ch;color:var(--mute);padding-top:8px}
+footer{background:#000;color:#cfcac0;font-size:15px;padding:26px max(5vw,18px)}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 24px}
+footer a{padding:10px 0;text-underline-offset:4px}
+footer p{margin-top:10px}
+@media(max-width:1120px){.tabs a,.tabs span{font-size:0;padding:0;height:6px;border:0;background:#4a4741;border-radius:3px}.tabs .done{background:var(--gold)}.tabs .on{background:#fff}.count{display:block}.tabs{gap:4px}}
+@media(max-width:860px){.lib,.plan{columns:1}.two{grid-template-columns:minmax(0,1fr)}.path{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:760px){.hero,.step{grid-template-columns:minmax(0,1fr)}.step{min-height:0}.side{gap:18px;padding-block:18px 28px}.art{width:min(62vw,250px);padding:10px}.bar0{gap:14px}.bar0 img{height:38px;width:81px}.acts .btn,.hero .btn{width:100%}}
+@media(prefers-reduced-motion:no-preference){.win svg.ok path{stroke-dasharray:80;animation:d .5s ease-out}@keyframes d{from{stroke-dashoffset:80}}}
+</style></head><body>
+<header class="bar0"><a href="#inicio"><img src="logo.png" alt="Prosper: início"></a><nav class="tabs" id="tabs" aria-label="Passos"></nav><span class="count" id="count"></span></header>
+<main>
+<div id="v-inicio" hidden>
+<section class="band home"><div class="in hero">
+<a class="frame" href="https://drive.google.com/open?id=1A2aNYmAtDTPBqHoedtUt34JXQqLT_XpT" target="_blank" rel="noopener"><span class="shot"><img src="flavi.jpg" alt="Flavi no vídeo de explicação"></span><span class="cap">Vídeo explicativo da Flavi</span></a>
+<div><h1>Do primeiro acesso à sua licença <span style="white-space:nowrap">2-14</span> na Flórida</h1><p>Um passo de cada vez. Quando você confirma que terminou, o próximo se abre.</p><a class="btn" id="go" href="#fbj">Começar</a></div>
+</div></section>
+<section class="band"><div class="in"><h2 style="margin-bottom:18px">Seu caminho</h2><ol class="path" id="path"></ol></div></section></div>
+<div id="v-passo" hidden></div>
+<div id="v-aulas" hidden>
+<section class="band"><div class="in"><h2>Aulas e resumos para a prova</h2><p class="sub">Siga as aulas do curso principal na ordem. O resto é reforço.</p><div class="lib" id="less"></div></div></section>
+<section class="band soft"><div class="in"><h2>Leis da Flórida são 35 das 85 questões da prova</h2><p class="sub">Comece por elas se o tempo estiver curto.</p><div class="two"><div id="bars"></div><dl class="facts" id="facts"></dl></div></div></section>
+<section class="band"><div class="in"><h2>Monte seu plano de estudo</h2><p class="sub">Coloque a data da prova e veja o que estudar em cada dia.</p><div class="form"><label for="dt">Data da prova<input type="date" id="dt"></label><label for="wk">Dias de estudo<select id="wk"><option value="12345">Segunda a sexta</option><option value="135">Segunda, quarta e sexta</option><option value="06">Sábado e domingo</option><option value="0123456">Todos os dias</option></select></label></div><ol class="plan" id="plan"></ol></div></section></div>
+<div id="v-tutoriais" hidden><section class="band"><div class="in"><h2>Tutoriais para o dia a dia</h2><p class="sub">Para quem já tem a licença. A busca também procura nas aulas.</p><input type="search" id="q" placeholder="Busque: comissão, apólice, riders…" aria-label="Buscar vídeos e materiais"><div class="lib" id="tuts"></div></div></section></div>
+<div id="v-duvidas" hidden><section class="band"><div class="in"><h2>Dúvidas comuns</h2><div class="faq">
+<details open><summary>O que a licença 2-14 permite?</summary><p>Trabalhar com seguro de vida e anuidades na Flórida.</p></details>
+<details open><summary>Não sou cidadão americano. Posso tirar a licença?</summary><p>Sim, com autorização de trabalho válida e SSN. Você envia uma cópia do documento para AgentLicensing@MyFloridaCFO.com.</p></details>
+<details open><summary>Não passei na prova. E agora?</summary><p>Você pode tentar até 5 vezes em 12 meses. Use o resultado por assunto para decidir o que revisar.</p></details>
+<details open><summary>Passei. Quanto tempo tenho para pedir a licença?</summary><p>Um ano a partir da data da aprovação. Depois disso, é preciso refazer a prova.</p></details>
+<details open><summary>Já posso vender com a licença aprovada?</summary><p>Ainda não. A seguradora precisa confirmar o seu appointment, no último passo.</p></details></div><div id="wa" style="margin-top:24px"></div>
+<p class="sub">Regras conferidas em 4 de dezembro de 2026. Confirme taxas e prazos no site oficial antes de pagar: <a href="https://www.myfloridacfo.com/docs-sf/insurance-agents-and-agency-services-libraries/agents-docs/licensure/agents-adjusters/2-14-resident-life-agent-license.pdf" target="_blank" rel="noopener">licença 2-14</a>, <a href="https://www.myfloridacfo.com/division/agents/Licensing/Agents-and-Adjusters/Exams" target="_blank" rel="noopener">prova</a> e <a href="https://nipr.com/licensing-center/state-requirements/florida-resident-licensing-individual" target="_blank" rel="noopener">NIPR</a>.</p></div></section></div>
+</main>
+<footer><nav><a href="#inicio">Início</a><a href="#aulas">Aulas</a><a href="#tutoriais">Tutoriais</a><a href="#duvidas">Dúvidas</a></nav><p>Seu progresso fica salvo neste aparelho.</p></footer>
+<script>{
+const $=i=>document.getElementById(i),KEY='prosper-u2';
+let S={at:0,ck:{},dt:'',wk:'12345'};try{S={...S,...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const WA='17866228326',wa=m=>`https://wa.me/${WA}?text=${encodeURIComponent(m)}`;
+const chat='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z"/></svg>';
+const play='<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#f3b229"/><path d="M14 11l12 7-12 7z" fill="#111"/></svg>';
+const doc='<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="none" stroke="currentColor" opacity=".45"/><path d="M12 12h12M12 18h12M12 24h8" stroke="currentColor" stroke-width="2"/></svg>';
+const iv='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z" fill="currentColor"/></svg>',ia='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
+const href=u=>/^(http|#)/.test(u)?u:'https://drive.google.com/open?id='+u;
+const tgt=u=>u[0]==='#'?'':'target="_blank" rel="noopener"';
+const item=([t,u,n,k])=>`<a class="vid" ${tgt(u)} href="${href(u)}">${k?doc:play}<span>${t}${n?`<small>${n}</small>`:''}</span></a>`;
+/* desenhos: um objeto por passo */
+const art={
+fbj:'<path d="M98 46l38-20h48l38 20 30 34 14 120-38 8-8-76v84H100v-84l-8 76-38-8L68 80z" fill="#34312d"/><path d="M136 26h48l-24 92z" fill="#fff"/><path d="M136 26l24 92-14 98h-46V74l12-36zM184 26l-24 92 14 98h46V74l-12-36z" fill="#46423c"/><path d="M136 26l-22 14-6 34 18 4-8 12 42 28zM184 26l22 14 6 34-18 4 8 12-42 28z" fill="#5d5850"/><path d="M152 34h16l-4 14 8 42-12 22-12-22 8-42z" fill="#f3b229"/><circle cx="160" cy="146" r="5" fill="#f3b229"/><circle cx="160" cy="176" r="5" fill="#f3b229"/><path d="M188 102l24-5v8l-24 5z" fill="#f3b229"/>',
+curso:'<rect x="62" y="38" width="196" height="132" rx="10" fill="#46423c"/><rect x="72" y="48" width="176" height="112" fill="#fff"/><circle cx="160" cy="104" r="32" fill="#f3b229"/><path d="M150 86l30 18-30 18z" fill="#111"/><path d="M34 176h252l-14 22H48z" fill="#8b857a"/><path d="M34 176h252l-3 6H37z" fill="#c9c4b8"/>',
+estudo:'<path d="M160 64C130 42 84 40 40 50v142c44-10 90-8 120 14z" fill="#fff"/><path d="M160 64c30-22 76-24 120-14v142c-44-10-90-8-120 14z" fill="#ddd8cc"/><g fill="none" stroke="#8b857a" stroke-width="5"><path d="M60 82c30-5 58-2 82 9M60 108c30-5 58-2 82 9M60 134c30-5 58-2 82 9M178 91c24-11 52-14 82-9M178 117c24-11 52-14 82-9"/></g><path d="M214 42l26 2v72l-13-12-13 12z" fill="#f3b229"/>',
+prova:'<rect x="82" y="22" width="140" height="196" rx="6" fill="#fff"/><g stroke="#b8b2a7" stroke-width="7"><path d="M134 62h66M134 102h66M134 142h66M134 182h40"/></g><g fill="none" stroke="#f3b229" stroke-width="8"><path d="M100 62l8 8 14-16M100 102l8 8 14-16M100 142l8 8 14-16"/></g><g transform="rotate(32 236 140)"><rect x="226" y="70" width="22" height="110" fill="#f3b229"/><rect x="226" y="58" width="22" height="14" fill="#8b857a"/><path d="M226 180h22l-11 26z" fill="#ddd8cc"/><path d="M233 196h8l-4 10z" fill="#111"/></g>',
+nipr:'<rect x="58" y="48" width="150" height="172" rx="6" fill="#ddd8cc"/><rect x="44" y="34" width="150" height="172" rx="6" fill="#fff"/><path d="M64 62h74" stroke="#111" stroke-width="10"/><path d="M64 90h108M64 112h108M64 134h70" stroke="#b8b2a7" stroke-width="7"/><path d="M64 178c12-22 20 14 30-4s14 6 26-2" fill="none" stroke="#111" stroke-width="4"/><circle cx="222" cy="146" r="50" fill="#f3b229"/><path d="M200 146l16 17 30-34" fill="none" stroke="#111" stroke-width="10"/>',
+digitais:'<g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"><path d="M86 152c-8-64 22-118 74-118s82 50 76 118"/><path d="M108 182c-14-66 4-122 52-122s66 60 50 130"/></g><g fill="none" stroke="#f3b229" stroke-width="9" stroke-linecap="round"><path d="M132 200c-16-62-10-114 28-114s40 62 22 122"/><path d="M158 212c-10-44-14-98 2-98s10 48 0 70"/></g>',
+licenca:'<rect x="34" y="50" width="252" height="150" rx="14" fill="#fff"/><path d="M34 84V64a14 14 0 0 1 14-14h224a14 14 0 0 1 14 14v20z" fill="#f3b229"/><circle cx="90" cy="126" r="19" fill="#8b857a"/><path d="M58 182c0-42 64-42 64 0z" fill="#8b857a"/><path d="M146 114h112" stroke="#111" stroke-width="10"/><path d="M146 140h86M146 164h60" stroke="#b8b2a7" stroke-width="7"/><path d="M52 68h84" stroke="#111" stroke-width="7"/>',
+seguro:'<path d="M160 22l88 30v62c0 56-38 88-88 106-50-18-88-50-88-106V52z" fill="#fff"/><path d="M160 22l88 30v62c0 56-38 88-88 106z" fill="#ddd8cc"/><path d="M160 48l64 22v44c0 40-27 64-64 78-37-14-64-38-64-78V70z" fill="#f3b229"/><path d="M128 118l24 25 42-48" fill="none" stroke="#111" stroke-width="13"/>',
+email:'<rect x="44" y="58" width="232" height="146" rx="10" fill="#fff"/><path d="M44 196l86-74h60l86 74a10 10 0 0 1-10 8H54a10 10 0 0 1-10-8z" fill="#ddd8cc"/><path d="M44 68a10 10 0 0 1 10-10h212a10 10 0 0 1 10 10l-116 86z" fill="#f3b229"/>',
+application:'<rect x="76" y="34" width="168" height="190" rx="10" fill="#8b857a"/><rect x="88" y="50" width="144" height="162" fill="#fff"/><rect x="124" y="22" width="72" height="34" rx="8" fill="#f3b229"/><circle cx="160" cy="38" r="6" fill="#111"/><g fill="none" stroke="#b8b2a7" stroke-width="5"><rect x="104" y="78" width="112" height="22"/><rect x="104" y="112" width="112" height="22"/><rect x="104" y="146" width="66" height="22"/></g><path d="M112 89h62M112 123h44" stroke="#111" stroke-width="6"/><rect x="104" y="182" width="112" height="16" rx="4" fill="#f3b229"/>',
+acesso:'<g transform="rotate(-18 160 120)"><circle cx="92" cy="120" r="54" fill="#f3b229"/><circle cx="80" cy="120" r="20" fill="#000"/><rect x="138" y="106" width="150" height="28" fill="#f3b229"/><path d="M232 134h20v30h-20zM264 134h20v22h-20z" fill="#f3b229"/><path d="M138 106h150v9H138z" fill="#ffd57f"/></g>'};
+/* passos: do = [tarefa, detalhe, [[botão, link, 'v' vídeo]]] */
+const steps=[
+{id:'fbj',s:'FBJ',h:'Comece pela Fábrica de Black Jackets',p:'Aqui o coach Geronimo Theml ajuda você a manter a motivação do começo ao fim.',do:[
+['Veja como entrar','',[['Assistir ao vídeo','1MjEGfWANWOdMc-fslpb-afFkRO6F0r1U','v']]],
+['Faça sua inscrição','Escolha a Prosper Agency, de Vini e Flavi. O pagamento é simbólico.',[['Fazer o primeiro acesso','https://fabricadeblackjackets.carrd.co']]],
+['Entre na área de membros','Use este link sempre que quiser voltar.',[['Fazer login','https://membros.fabricadeblackjackets.com/auth/login']]]]},
+{id:'curso',s:'Curso',h:'Faça o curso obrigatório de 30 horas',p:'Ele é exigido pela Flórida para tirar a licença 2-14.',do:[
+['Entre no Xcel','Cadastre o nome igual ao do seu documento.',[['Assistir ao vídeo','1q5TNLxLP_lxpIXjOCaGX8qu83_ld65GQ','v'],['Abrir o Xcel','https://my.xcelsolutions.com']]],
+['Complete as 30 horas','Veja como usar o curso também para estudar.',[['Assistir ao vídeo','1EZQ3DA-v7WqsgJek0HC0_e8_1Q3z-nuj','v']]],
+['Guarde o certificado','Ele vale por 4 anos.',[]]]},
+{id:'estudo',s:'Estudar',h:'Estude até chegar a 80% nos simulados',p:'A prova pede 70%. Os 10% a mais são sua margem de segurança.',do:[
+['Entenda como é a prova','',[['Como é a prova','1hOWaO8RgYG785dE4Yd8OFuskhGyi2uj3','v'],['Como passar, com o Vini','1Kh2MVE3FvQ7fVfH-aGHT3R1i_8MmG2NJ','v']]],
+['Assista às aulas','Na mesma página você monta seu plano de estudo.',[['Ver as aulas','#aulas']]],
+['Faça simulados até acertar 80%','Se o acesso acabar, veja como renovar.',[['Renovar o Xcel','1rrYzxDhnb5m-xuGAvXMsZp1cJ80kxMf1','v']]]]},
+{id:'prova',s:'Prova',h:'Agende e faça a prova',p:'A prova é presencial, tem 2 horas e custa cerca de $44.',end:'Passei na prova',do:[
+['Agende na Pearson VUE','Para remarcar sem perder a taxa, avise com 48 horas.',[['Assistir ao vídeo','1kidJFGQcBYN72kvrLBT8dsXQxdmtXrCe','v'],['Agendar a prova','https://wsr.pearsonvue.com/testtaker/signin/SignInPage/FLINS?locale=en_US']]],
+['Separe seu documento','O nome precisa ser igual ao do agendamento.',[]],
+['Faça a prova','Não passou? Veja como agendar a revisão e tente de novo.',[['Agendar a revisão','1WXwxDOI_K1SDMr98zuRud37n6u_g-B-h','v']]]]},
+{id:'digitais',s:'Digitais',hi:'Parabéns, você passou na prova!',h:'Agora faça o fingerprint',p:'É o primeiro passo para pegar sua licença. A Flórida usa suas digitais para checar seus antecedentes.',do:[
+['Veja como agendar','',[['Assistir ao vídeo','1Jvz5nq3e4uiK-K-SNuzlZN0Gv4Chx5zv','v']]],
+['Agende na IdentoGO','Você paga direto para eles.',[['Agendar o fingerprint','https://fl.state.identogo.com/?RESTART&DFSORI=DFS-1-FL921060Z']]],
+['Vá fazer a coleta','Leve seu documento.',[]]]},
+{id:'nipr',s:'NIPR',h:'Peça sua licença no NIPR',p:'O estado cobra $50, mais $5 por linha. O NIPR cobra uma taxa à parte.',do:[
+['Veja como preencher','Assista antes de começar o pedido.',[['Assistir ao vídeo','1_V2A6lu18ukiXp8xKijNKq20p0CP1PPh','v']]],
+['Faça o pedido no NIPR','Use o nome igual ao do seu documento.',[['Abrir o NIPR','https://nipr.com']]],
+['Envie sua autorização de trabalho','Mande uma cópia para AgentLicensing@MyFloridaCFO.com. Se você tem cidadania americana, só marque e siga.',[]]]},
+{id:'licenca',s:'DICE',h:'Imprima sua licença no DICE',p:'O estado manda um e-mail quando ela é aprovada.',end:'Minha licença está na mão',do:[
+['Acompanhe o pedido no DICE','Crie sua conta no MyProfile. Se faltar alguma coisa, aparece lá.',[['Abrir o DICE','https://dice.fldfs.com/public/pb_index.aspx']]],
+['Imprima e salve em PDF','Você vai precisar dela no próximo passo.',[['Assistir ao vídeo','11ywRZMgWtDhTtYpzoRTGBwQT02imU6e1','v']]]]},
+{id:'email',s:'E-mail',h:'Envie o e-mail com sua licença',p:'É assim que você pede seu cadastro na seguradora.',do:[
+['Veja como escrever o e-mail','',[['Assistir ao vídeo','1_tfI0LhojoGleu2VA5IiAiTDX9IPunk2','v']]],
+['Envie com a licença em anexo','Use o PDF que você salvou no passo anterior.',[]]]},
+{id:'application',s:'Application',h:'Preencha a application da NLG',p:'É o seu cadastro como agente na seguradora.',do:[
+['Preencha a application','Use os mesmos dados da sua licença. Ficou em dúvida? Toque em Preciso de ajuda.',[]],
+['Revise e envie','',[]]]},
+{id:'seguro',s:'E&amp;O',h:'Faça seu E&amp;O pela NEXT',p:'É o seguro de erros e omissões, que protege o seu trabalho. A NEXT agora se chama ERGO NEXT.',do:[
+['Veja como fazer','',[['Assistir ao vídeo','1ACNMOvcDiDuJsZ2BeHp68bNip58KRvJC','v']]],
+['Contrate o E&amp;O','Confira se cobre seguro de vida e anuidades e atende ao valor pedido pela seguradora.',[['Abrir a ERGO NEXT','https://www.nextinsurance.com/business/insurance-agent-insurance/']]],
+['Salve o certificado em PDF','',[]]]},
+{id:'acesso',s:'Login',h:'Aguarde seu login e senha da NLG',p:'Este é o último passo. Com o appointment confirmado, você já pode fazer as policies.',end:'Recebi meu login e senha',do:[
+['Aguarde o recebimento do seu login e senha','Quando chegar, guarde a senha em um lugar seguro e não compartilhe.',[]],
+['Conheça o site da NLG','',[['Assistir ao vídeo','1rmkl5y0DbgyPi2u7BSfoo_H2MT1c5kuv','v']]],
+['Confirme seu appointment','Só comece a vender depois dessa confirmação.',[]]]}];
+const exam=[['Leis da Flórida: todas as linhas',20,1],['Leis da Flórida: vida e anuidades',15,1],['Tipos de apólice',15],['Riders, cláusulas, opções e exclusões',15],['Aplicação, underwriting e entrega',12],['Aposentadoria e outros conceitos',8]];
+const main=[['Aula 1: tipos de seguro','1ZCk5Tn5APaoO5R0DCQNqqFxNDN_liNll'],['Aula 2: cláusulas e riders','1C-nqPRjEJbY5sKNjnbewardAOKOvrmTm'],['Aula 3: seguradora, aplicação e underwriting','1whlAkdl7F8OsMeFw9i6Pp7YPCjbiR5e2'],['Aula 4: aposentadoria','1aBQ-pvnxHBOkUfpN-jX-SKCaypkcRIGv'],['Aulas 5 e 6: Social Security e underwriting','1JoZDZ334inqbcXm1Xk_8RlMQs36JaQRK'],['Aula 7: leis da Flórida','1_K7BF2ClYsBgz4ZbewfnlUtOfRl9bJCG'],['Aula 8: tipos de apólice, avançado','1jLxZICQKID2pTtICFMP4UU9hSdpuCsyS']];
+const lessons=[['Curso principal',main],
+['Reforço',[['Resumão geral','10kqKNlaNssO2df0gli-yuhKiX6aHZ81C'],['Resumo em português e inglês','1lAckvZ-FpIPThvEoA3b6AX0FnU909Tdw'],['Contratos','1SwD4LYER8RQ8ycMXRyiI92uU8eM9v05S'],['Exercícios: tipos de apólice','1Nk_XdXlL39iBgzTpkytIgA3Xe8n3_uGL'],['Exercícios comentados','1jm7YqTlDRt8SETr4249Ka4VCUI4eSo9M'],['Simulados em inglês','1T5ZtgiaIE6Jjc6wPjPEKRPVorXKb5VPm','Pasta com vídeos']]],
+['Inglês e espanhol',[['Como passar na prova','1iKnw2aA7pP25ubjvdrJEcl5lp95z7wT-'],['Tipos de apólice explicados','1jxvJ2fd49gTXXGn39OWOzwdp6AV3iw5O'],['Apólices, riders e entrega','1rq5MP8xWHIK8fwdoIkf7P67CFwYtbQOz'],['Leis estaduais','1VKoxWTsOz_wnmZHiRauG614eRykAB9cv'],['Leis estaduais: exercícios','1SyxHJKNGkkCi4-WWca2g7-HQo_854lMV'],['Leis da Flórida em espanhol','1gSXiXWcZUCphip_uxYVC3xYb-FWdiTWR'],['Aula de 1 h em espanhol e 1 h em inglês','1kj45Vk6kjK0Y1RVp14WtwI5O_qN4D8oZ']]],
+['Prof. José Maurício',[['Aula 1, parte 1','1mPOeh2H-b445LaNjLLyY3xV0sx8iqeEe','1 h 29 min'],['Aula 1, parte 2','1aJYB-58NH39-AwfoEWoZrdl2g3g9v0ZS','1 h 57 min'],['Aula 1, parte 3','1wpWfswWsWEQ9Bqp-BSn9nFdwJjUkuGJd','1 h 7 min'],['Aula 1, parte 4','13s8kUZGDQzIJKKYRqHlXd4GHYfk9cr8C','1 h 26 min']]],
+['Para ler e revisar',[['Resumos em português','1-S4iI2ihwxLQh3RFP918iCxkWMpX1F3v','Guias por capítulo e glossário','d'],['Resumos em inglês','1-1_KutWw6nszxEEHV4I8Phb8FKCJtDcN','11 PDFs por assunto','d'],['Material da Bia','1CR8UgkZSn-gty59MjxrsmRb02wnJgvvU','Aulas e PDFs','d'],['Cola de estudo: leis estaduais','1PGRsLt4am09ngPsmYh257IMxAWb-dkqS','','d'],['Cola de estudo: tipos de apólice','1YJmt7kgvMGIzNhr4zLRAQn8x6JYh2h2e','','d'],['Guia de estudo da Geórgia','1jmlOFT-phLhuTUbf7CyCtODSmtowxiYu','Para quem vai tirar a licença lá','d']]]];
+const tuts=[['Cotação e venda',[['Como fazer uma cotação','1C_JymCsJxSqQoBs2l5rv1NpOCdRHkAuU'],['Como simular um plano de college','1Ti6CSYSvMjPC0HkSthvyvZiv2b5hasb9'],['Como mudar o estado do cliente','1YJvy_ZTPpwjykZuycusADrej9gh5gR_R'],['Como tirar licença em outros estados pelo NIPR','1qeE-IJRt8_nqiN-J8MhavsM6zxQqbwGZ'],['Como pedir material de marketing da NLG','1pLY4vmcaKrCi8z2aGeZ2WySs9Pi1Fka3']]],
+['Depois da aplicação',[['Como acompanhar um cliente na seguradora','1kR8Buicc0H6mqVtWq6q4AJ5FSbTwJa_7'],['Como saber quem fará o exame médico','1IdJPkKJaRdjQnsX1-4YjDVscEbRCIEby'],['Como achar o formulário que a NLG pede','1AY2UPVWPGdUIlp6jBTYajovY6ICgQFji'],['Como acessar formulários da NLG','1sYdKr7a9Gt_UwviAhzl0Zi4Vd5hyUoNY'],['Como entregar a apólice eletronicamente','1zcM-zEmg7h2kqIOU1dTSe46ClcCmiEc_','Inclui como desbloquear a senha'],['Como baixar a apólice em PDF','16SW5BfpEBGfiBXs0vx0F5PFvnfBo4Tas'],['Como pedir um loan em uma IUL','1pZgYeItKUe7NyvP2p6wqLrzoygixw3C3']]],
+['Comissões e impostos',[['Como trocar a conta das comissões na NLG','1UVZ3_DETfnpQ9YrDpnmPKCD3fFlteAxh'],['Alterar a conta das comissões: outro vídeo','1qLgDHwYxhQad5PXb1MsIDSsEBidya4z0'],['Como acessar seu 1099 da NLG','1JI4rH3dOLH-IoJ2QdIJT_bbCxtRWq0ro'],['Como adicionar o PC Sheet na Five Rings','1pN5Nyd9cr0F90BEzC10Fm0RoqWI_sADy']]],
+['Equipe e treinamento',[['Como cadastrar um novo agente','1TpMbWJtsL7KH0zjNCOPLyXkJ4Xexdv3G'],['Como compartilhar contatos do celular','12zBdiwbeFhgZQyR_9_7lnSCtRSYDOhGj'],['Fábrica de Black Jackets: como acessar','1MjEGfWANWOdMc-fslpb-afFkRO6F0r1U'],['Million Dollar Training, com Gustavo Couto','1_dAXQOn5eT9W0DOd3S6WNhhE2kZHxYIv']]]];
+const groups=g=>g.map(([t,v])=>`<div class="grp"><h3>${t}</h3>${v.map(item).join('')}</div>`).join('');
+
+const N=steps.length,txt=s=>s.replace('&amp;','&');
+let view='';
+function tabs(i){$('tabs').innerHTML=steps.map((s,k)=>{const c=(k<S.at?'done ':'')+(k===i?'on':'');return k<=S.at?`<a href="#${s.id}" class="${c}" ${k===i?'aria-current="step"':''} aria-label="Passo ${k+1}: ${s.s}">${s.s}</a>`:`<span class="${c}" aria-hidden="true">${s.s}</span>`}).join('');
+ $('count').textContent=i>=0?`${i+1} de ${N}`:`${S.at} de ${N}`}
+function step(i){const s=steps[i],done=i<S.at;
+ $('v-passo').innerHTML=`<section class="step"><div class="side"><div class="art"><svg viewBox="0 0 320 240" aria-hidden="true">${art[s.id]}</svg></div><div>${s.hi?`<p class="hi">${s.hi}</p>`:''}<h1>${s.h}</h1><p>${s.p}</p></div></div>
+<div class="work"><h2>${done?'Passo concluído':'O que fazer agora'}</h2><ol class="todo">${s.do.map(([t,d,l],j)=>`<li><div><h3>${j+1}. ${t}</h3>${d?`<p>${d}</p>`:''}${l.length?`<div class="links">${l.map(([b,u,v])=>`<a href="${href(u)}" ${tgt(u)}>${v?iv:ia}${b}</a>`).join('')}</div>`:''}</div><label class="tick" for="t${j}"><input type="checkbox" id="t${j}" data-k="${s.id}-${j}" aria-label="${t}: feito" ${done||S.ck[s.id+'-'+j]?'checked':''} ${done?'disabled':''}>Feito</label></li>`).join('')}</ol>
+<div class="acts">${done?(i+1<N?`<a class="btn" href="#${steps[Math.min(S.at,N-1)].id}">Voltar ao passo atual</a>`:'<a class="btn" href="#tutoriais">Ver tutoriais</a>'):`<button class="btn" id="ok" type="button">${s.end||'Concluí este passo'}</button><p class="hint" id="hint" aria-live="polite"></p>`}
+<a class="btn out" target="_blank" rel="noopener" href="${wa(`Oi! Estou no passo ${i+1} (${txt(s.s)}) da licença 2-14 e preciso de ajuda.`)}">${chat}Preciso de ajuda</a></div></div></section>`;
+ const upd=()=>{const b=$('ok');if(!b)return;const left=s.do.filter((_,j)=>!S.ck[s.id+'-'+j]).length;b.disabled=left>0;$('hint').textContent=left?`Marque ${left===1?'a última tarefa':`as ${left} tarefas`} para concluir.`:'Tudo pronto. Confirme para abrir o próximo passo.'};
+ $('v-passo').onchange=e=>{if(e.target.dataset.k){S.ck[e.target.dataset.k]=e.target.checked;save();upd()}};
+ if($('ok'))$('ok').onclick=()=>{S.at=i+1;save();win(i)};upd()}
+function win(i){const s=steps[i],n=steps[i+1];tabs(i);
+ $('v-passo').innerHTML=`<section class="win"><div><svg class="ok" viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="58" fill="#000"/><path d="M34 62l18 19 35-40" fill="none" stroke="#f3b229" stroke-width="10"/></svg><h1 tabindex="-1" id="wh">${n?`Passo ${i+1} concluído!`:'Você concluiu todos os passos!'}</h1><p>${n?'Avise a equipe e siga para o próximo passo.':'Parabéns! Avise a equipe e conheça os tutoriais do dia a dia.'}</p>
+<a class="btn dark" target="_blank" rel="noopener" href="${wa(`Oi! Concluí o passo ${i+1} (${txt(s.s)}) da licença 2-14.`+(n?` Agora vou para o passo ${i+2} (${txt(n.s)}).`:' Terminei todos os passos!'))}">${chat}Avisar no WhatsApp</a>
+<a class="btn out" href="#${n?n.id:'tutoriais'}">${n?`Ir para o passo ${i+2}: ${n.s}`:'Ver tutoriais'}</a></div></section>`;scrollTo(0,0);$('wh').focus({preventScroll:true})}
+function home(){const at=Math.min(S.at,N-1);$('go').textContent=S.at>=N?'Ver tutoriais':S.at?`Continuar no passo ${at+1}`:'Começar';$('go').href=S.at>=N?'#tutoriais':'#'+steps[at].id;
+ $('path').innerHTML=steps.map((s,k)=>k<=S.at?`<li class="${k<S.at?'done':'now'}"><a href="#${s.id}"><i>${k<S.at?'✓':k+1}</i>${s.h}</a></li>`:`<li><span class="row"><i>${k+1}</i>${s.h}</span></li>`).join('')}
+function route(){let h=location.hash.slice(1);const i0=steps.findIndex(s=>s.id===h);
+ if(i0<0&&!['inicio','aulas','tutoriais','duvidas'].includes(h))h=S.at>0&&S.at<N?steps[S.at].id:'inicio';
+ const i=steps.findIndex(s=>s.id===h);
+ if(i>S.at){S.at=i;save()} // link enviado pela equipe abre direto neste passo
+ view=i>=0?'passo':h;for(const v of ['inicio','passo','aulas','tutoriais','duvidas'])$('v-'+v).hidden=v!==view;
+ tabs(i);if(i>=0)step(i);if(view==='inicio')home();scrollTo(0,0)}
+$('wa').innerHTML=`<a class="btn" target="_blank" rel="noopener" href="${wa('Oi! Estou tirando a licença 2-14 e tenho uma dúvida.')}">${chat}Perguntar no WhatsApp</a>`;
+$('facts').innerHTML=[['Para passar','70%'],['Questões','95, das quais 85 valem nota'],['Tempo','2 horas'],['Tentativas','Até 5 em 12 meses'],['Validade da nota','1 ano']].map(([a,b])=>`<div><dt>${a}</dt><dd>${b}</dd></div>`).join('');
+$('bars').innerHTML=exam.map(([t,n,h])=>`<div class="bar ${h?'hot':''}"><span>${t}</span><u style="width:${n*5}%"></u><strong>${n}</strong></div>`).join('');
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const tasks=[...main.map(m=>m[0]),'Resumão geral','Leis estaduais: aula e exercícios','Simulado 1 e revisão dos erros','Revisar o assunto mais fraco','Simulado 2 e revisão dos erros','Leis da Flórida: revisão final','Simulado final: meta de 80%'];
+function plan(){const [y,m,d]=$('dt').value.split('-').map(Number),end=new Date(y,m-1,d),days=[],c=new Date();c.setHours(0,0,0,0);
+ if(y)for(;c<end&&days.length<400;c.setDate(c.getDate()+1))if(S.wk.includes(c.getDay()))days.push(new Date(c));
+ if(!days.length){$('plan').innerHTML='<li style="display:block">Escolha uma data futura que deixe pelo menos um dia de estudo.</li>';return}
+ const by=new Map();tasks.forEach((t,i)=>{const k=days.length>=tasks.length?Math.round(i*(days.length-1)/(tasks.length-1)):Math.floor(i*days.length/tasks.length);by.set(k,[...(by.get(k)||[]),t])});
+ const fmt=x=>x.toLocaleDateString('pt-BR',{weekday:'short',day:'numeric',month:'short'}).replace(/\./g,'').replace(' de ',' ');
+ $('plan').innerHTML=[...by].map(([k,t])=>`<li><time datetime="${iso(days[k])}">${fmt(days[k])}</time><span>${t.join('<br>')}</span></li>`).join('')+`<li><time>${fmt(end)}</time><strong>Dia da prova</strong></li>`}
+const norm=s=>s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();
+function search(){const w=norm($('q').value).split(/\s+/).filter(Boolean).map(k=>k.length>5?k.slice(0,-2):k);if(!w.length){$('tuts').innerHTML=groups(tuts);return}
+ const all=[...lessons,...tuts];
+ const hit=all.map(([t,v])=>[t,v.filter(x=>w.every(k=>norm(t+' '+x[0]+' '+(x[2]||'')).includes(k)))]).filter(g=>g[1].length);
+ $('tuts').innerHTML=hit.length?groups(hit):'<p class="sub">Nada encontrado. Tente uma palavra só, como “apólice” ou “NIPR”.</p>'}
+
+$('less').innerHTML=groups(lessons);
+const df=new Date();df.setDate(df.getDate()+30);$('dt').value=S.dt&&S.dt>iso(new Date())?S.dt:iso(df);$('dt').min=iso(new Date());$('wk').value=S.wk;
+$('dt').onchange=()=>{S.dt=$('dt').value;save();plan()};$('wk').onchange=()=>{S.wk=$('wk').value;save();plan()};$('q').oninput=search;
+addEventListener('hashchange',route);plan();search();route();
+}</script></body></html>
