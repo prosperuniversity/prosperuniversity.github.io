@@ -87,7 +87,7 @@ button,input,select{font:inherit;color:inherit}
 .links a:hover{background:var(--line)}
 .links svg{width:18px;height:18px;flex:none}
 .copy{margin-top:12px;border:1px solid var(--line);border-radius:10px;padding:14px 16px}
-.copy .ct{margin:0 0 12px;font-size:16px;line-height:1.5}
+.copy .ct{margin:0 0 12px;overflow-wrap:anywhere;font-size:16px;line-height:1.5}
 .cbtn{display:inline-flex;align-items:center;min-height:46px;padding:8px 16px;border:0;border-radius:10px;background:var(--soft);font:inherit;font-weight:600;font-size:16px;cursor:pointer;color:inherit}
 .cbtn:hover{background:var(--line)}
 .tick{display:flex;align-items:center;gap:8px;min-height:46px;cursor:pointer;font-weight:600;font-size:16px}
@@ -168,8 +168,8 @@ const chat='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-wi
 const play='<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="18" fill="#f3b229"/><path d="M14 11l12 7-12 7z" fill="#111"/></svg>';
 const doc='<svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="none" stroke="currentColor" opacity=".45"/><path d="M12 12h12M12 18h12M12 24h8" stroke="currentColor" stroke-width="2"/></svg>';
 const iv='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z" fill="currentColor"/></svg>',ia='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M5 13L13 5M6 5h7v7" fill="none" stroke="currentColor" stroke-width="2"/></svg>';
-const href=u=>/^(http|#)/.test(u)?u:'https://drive.google.com/open?id='+u;
-const tgt=u=>u[0]==='#'?'':'target="_blank" rel="noopener"';
+const href=u=>/^(http|#|mailto:)/.test(u)?u:'https://drive.google.com/open?id='+u;
+const tgt=u=>/^(#|mailto:)/.test(u)?'':'target="_blank" rel="noopener"';
 const item=([t,u,n,k])=>`<a class="vid" ${tgt(u)} href="${href(u)}">${k?doc:play}<span>${t}${n?`<small>${n}</small>`:''}</span></a>`;
 /* desenhos: um objeto por passo */
 const art={
@@ -216,7 +216,7 @@ const steps=[
 {id:'email',s:'E-mail',h:'Envie o e-mail com sua licença',p:'É assim que você pede seu cadastro na seguradora.',do:[
 ['Veja como escrever o e-mail','',[['Assistir ao vídeo','1_tfI0LhojoGleu2VA5IiAiTDX9IPunk2','v']]],
 ['Copie o texto do e-mail','Troque [SEU NOME] pelo seu nome.',[],'Hi, my name is [SEU NOME]. I am on Team Brazillionaires and I just got my license.\nCould you please send me the link to get appointed with National Life? Thank you!'],
-['Envie com a licença em anexo','Use o PDF que você salvou no passo anterior.',[]]]},
+['Envie para a Five Rings com a licença em anexo','Mande para o e-mail abaixo e anexe o PDF da licença que você salvou no passo anterior.',[['Abrir o e-mail pronto','mailto:contracting@fiveringsfinancial.com?subject=New%20agent%20-%20appointment%20with%20National%20Life&body=Hi%2C%20my%20name%20is%20%5BSEU%20NOME%5D.%20I%20am%20on%20Team%20Brazillionaires%20and%20I%20just%20got%20my%20license.%0ACould%20you%20please%20send%20me%20the%20link%20to%20get%20appointed%20with%20National%20Life%3F%20Thank%20you!']],'contracting@fiveringsfinancial.com']]},
 {id:'application',s:'Application',h:'Preencha a application da NLG',p:'É o seu cadastro como agente na seguradora.',do:[
 ['Preencha a application','Use os mesmos dados da sua licença. Ficou em dúvida? Toque em Preciso de ajuda.',[]],
 ['Revise e envie','',[]]]},
@@ -247,11 +247,11 @@ function tabs(i){$('tabs').innerHTML=steps.map((s,k)=>{const c=(k<S.at?'done ':'
  $('count').textContent=i>=0?`${i+1} de ${N}`:`${S.at} de ${N}`}
 function step(i){const s=steps[i],done=i<S.at;
  $('v-passo').innerHTML=`<section class="step"><div class="side"><div class="art"><svg viewBox="0 0 320 240" aria-hidden="true">${art[s.id]}</svg></div><div>${s.hi?`<p class="hi">${s.hi}</p>`:''}<h1>${s.h}</h1><p>${s.p}</p></div></div>
-<div class="work"><h2>${done?'Passo concluído':'O que fazer agora'}</h2><ol class="todo">${s.do.map(([t,d,l,c],j)=>`<li><div><h3>${j+1}. ${t}</h3>${d?`<p>${d}</p>`:''}${l.length?`<div class="links">${l.map(([b,u,v])=>`<a href="${href(u)}" ${tgt(u)}>${v?iv:ia}${b}</a>`).join('')}</div>`:''}${c?`<div class="copy"><p class="ct">${c.replace(/\n/g,'<br>')}</p><button type="button" class="cbtn" data-c="${j}">Copiar texto</button></div>`:''}</div><label class="tick" for="t${j}"><input type="checkbox" id="t${j}" data-k="${s.id}-${j}" aria-label="${t}: feito" ${done||S.ck[s.id+'-'+j]?'checked':''} ${done?'disabled':''}>Feito</label></li>`).join('')}</ol>
+<div class="work"><h2>${done?'Passo concluído':'O que fazer agora'}</h2><ol class="todo">${s.do.map(([t,d,l,c],j)=>`<li><div><h3>${j+1}. ${t}</h3>${d?`<p>${d}</p>`:''}${l.length?`<div class="links">${l.map(([b,u,v])=>`<a href="${href(u)}" ${tgt(u)}>${v?iv:ia}${b}</a>`).join('')}</div>`:''}${c?`<div class="copy"><p class="ct">${c.replace(/\n/g,'<br>')}</p><button type="button" class="cbtn" data-c="${j}">${/^\S+@\S+$/.test(c)?'Copiar e-mail':'Copiar texto'}</button></div>`:''}</div><label class="tick" for="t${j}"><input type="checkbox" id="t${j}" data-k="${s.id}-${j}" aria-label="${t}: feito" ${done||S.ck[s.id+'-'+j]?'checked':''} ${done?'disabled':''}>Feito</label></li>`).join('')}</ol>
 <div class="acts">${done?(i+1<N?`<a class="btn" href="#${steps[Math.min(S.at,N-1)].id}">Voltar ao passo atual</a>`:'<a class="btn" href="#tutoriais">Ver tutoriais</a>'):`<button class="btn" id="ok" type="button">${s.end||'Concluí este passo'}</button><p class="hint" id="hint" aria-live="polite"></p>`}
 <a class="btn out" target="_blank" rel="noopener" href="${wa(`Oi! Estou no passo ${i+1} (${txt(s.s)}) da licença 2-14 e preciso de ajuda.`)}">${chat}Preciso de ajuda</a></div></div></section>`;
  const upd=()=>{const b=$('ok');if(!b)return;const left=s.do.filter((_,j)=>!S.ck[s.id+'-'+j]).length;b.disabled=left>0;$('hint').textContent=left?`Marque ${left===1?'a última tarefa':`as ${left} tarefas`} para concluir.`:'Tudo pronto. Confirme para abrir o próximo passo.'};
-  $('v-passo').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const t=s.do[b.dataset.c][3],ok=()=>{b.textContent='Copiado!';setTimeout(()=>b.textContent='Copiar texto',2500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>{});else{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()}};
+  $('v-passo').onclick=e=>{const b=e.target.closest('[data-c]');if(!b)return;const t=s.do[b.dataset.c][3],ok=()=>{const o=b.textContent;b.textContent='Copiado!';setTimeout(()=>b.textContent=o,2500)};if(navigator.clipboard)navigator.clipboard.writeText(t).then(ok,()=>{});else{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();document.execCommand('copy');a.remove();ok()}};
  $('v-passo').onchange=e=>{if(e.target.dataset.k){S.ck[e.target.dataset.k]=e.target.checked;save();upd()}};
  if($('ok'))$('ok').onclick=()=>{S.at=i+1;save();win(i)};upd()}
 function win(i){const s=steps[i],n=steps[i+1];tabs(i);
